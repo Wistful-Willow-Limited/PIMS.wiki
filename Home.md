@@ -1,0 +1,2 @@
+The purpose of the Project Information Management System (PIMS) is to provide Wistful Willow Limited with a centralized platform to organize, manage, and collaborate on information and links related to game development projects.
+![neutral_by_cone_in_dgr6unb](https://github.com/Wistful-Willow-Limited/PIMS/assets/154278919/8c0ee8ec-985f-49a4-a8f4-691a9c653329)
