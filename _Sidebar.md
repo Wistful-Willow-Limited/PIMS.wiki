@@ -1,4 +1,3 @@
 # Project Plan
-[[Project Plan]]
-
-[[Program Plan]]
+- [[Project Plan]]
+- [[Program Plan]]
